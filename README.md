@@ -1,4 +1,4 @@
-# Civic Resolve System (CityFix) 🏛️
+# Civic Resolve System (CityFix)
 
 A full-stack civic issue reporting and management portal built for citizens and municipal administrators. This platform enables users to submit civic complaints (e.g., potholes, garbage disposal, street lighting) and allows administrators to track, manage, update, and reply to issues in real-time.
 
